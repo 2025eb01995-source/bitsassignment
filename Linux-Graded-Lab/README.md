@@ -4,10 +4,10 @@
 Linux Graded Lab Assignment
 
 ## Student Name
-Vaibhavi Duggu
+Puttu Sai Swathi
 
 ## Roll Number
-2025EB02070
+2025eb01995
 
 ## Module Name
 Linux Administration / Operating Systems

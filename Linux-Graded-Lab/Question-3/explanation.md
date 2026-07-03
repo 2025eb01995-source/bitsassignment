@@ -2,9 +2,9 @@
 
 ### ls -li sample.txt hardlink.txt symlink.txt
 ```text
-123456 -rw-r--r-- 2 vaibhavi vaibhavi 42 Jul  2 10:45 hardlink.txt
-123456 -rw-r--r-- 2 vaibhavi vaibhavi 42 Jul  2 10:45 sample.txt
-123457 lrwxrwxrwx 1 vaibhavi vaibhavi 10 Jul  2 10:45 symlink.txt -> sample.txt
+123456 -rw-r--r-- 2 puttu puttu 42 Jul  2 10:45 hardlink.txt
+123456 -rw-r--r-- 2 puttu puttu 42 Jul  2 10:45 sample.txt
+123457 lrwxrwxrwx 1 puttu puttu 10 Jul  2 10:45 symlink.txt -> sample.txt
 ```
 The hard link shared the same inode number as sample.txt, confirming it references the same data. The symlink had a separate inode and pointed to the original file path.
 

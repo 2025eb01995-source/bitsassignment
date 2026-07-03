@@ -1,8 +1,8 @@
 ﻿Linux Secure Workspace Report
 =============================
 
-Prepared By: Vaibhavi Duggu
-Roll Number: 2025EB02070
+Prepared By: Puttu Sai Swathi
+Roll Number: 2025eb01995
 Module: Linux Administration / Operating Systems
 Date: 2026-07-02
 
@@ -15,7 +15,7 @@ Workspace Summary
 - Workspace Directory: ~/Linux-Lab-Workspace
 - Files Created: docs/plan.txt, notes/todo.txt
 - Permissions Applied: plan.txt set to u+rwx,g+rx,o-rwx; todo.txt set to 640
-- Ownership Verified: owner vaibhavi, group vaibhavi
+- Ownership Verified: owner puttu, group puttu
 - Umask Value: 0022
 
 Permission Model Notes

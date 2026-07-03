@@ -1,8 +1,8 @@
 ﻿File Access and I/O Investigation Report
 ======================================
 
-Prepared By: Vaibhavi Duggu
-Roll Number: 2025EB02070
+Prepared By: Puttu Sai Swathi
+Roll Number: 2025eb01995
 Module: Linux Administration / Operating Systems
 Date: 2026-07-02
 
